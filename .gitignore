@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.egg
+*.pyo
+*.pyd
+*.so
+
+# Venv
+.venv/
+.env/
+
+# Build & cache
+.build/
+dist/
+.eggs/
+.mypy_cache/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Data & outputs
+outputs/
+data/interim/
+data/processed/
+
+# VSCode
+.vscode/*
+!.vscode/settings.json
+
+# Streamlit
+.streamlit/
